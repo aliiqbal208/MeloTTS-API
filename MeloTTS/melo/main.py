@@ -26,6 +26,8 @@ def main(text, file, output_path, language, speaker, speed, device):
     if (not language == 'EN') and speaker:
         warnings.warn('You specified a speaker but the language is English.')
     from melo.api import TTS
+import utils.transport
+import utils.session
     model = TTS(language=language, device=device)
     speaker_ids = model.hps.data.spk2id
     if language == 'EN':
