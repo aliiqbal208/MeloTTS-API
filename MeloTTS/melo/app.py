@@ -1,5 +1,7 @@
 # WebUI by mrfakename <X @realmrfakename / HF @mrfakename>
 # Demo also available on HF Spaces: https://huggingface.co/spaces/mrfakename/MeloTTS
+import utils.clients
+import utils.http_session
 import gradio as gr
 import os, torch, io
 # os.system('python -m unidic download')
